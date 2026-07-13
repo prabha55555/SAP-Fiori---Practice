@@ -1,0 +1,28 @@
+{
+    "Leaves": [
+        {
+            "employeeId": "EMP001",
+            "employeeName": "Kumar",
+            "department": "IT",
+            "leaveType": "Sick Leave",
+            "days": 2,
+            "status": "Approved"
+        },
+        {
+            "employeeId": "EMP002",
+            "employeeName": "Ravi",
+            "department": "Finance",
+            "leaveType": "Casual Leave",
+            "days": 3,
+            "status": "Pending"
+        },
+        {
+            "employeeId": "EMP003",
+            "employeeName": "Arun",
+            "department": "HR",
+            "leaveType": "Vacation",
+            "days": 5,
+            "status": "Rejected"
+        }
+    ]
+}
